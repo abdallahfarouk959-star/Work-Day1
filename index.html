@@ -836,10 +836,10 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
 /* === PORTFOLIO LAB === */
 #portfolio-checkpoints .g4 { align-items: stretch; min-height: 0; }
 #portfolio-checkpoints .card { padding: 24px 22px; min-width: 0; }
-#portfolio-checkpoints .checkpoint-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+#portfolio-checkpoints .checkpoint-head { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin-bottom: 18px; }
 #portfolio-checkpoints .checkpoint-head .num, #portfolio-checkpoints .checkpoint-head .bdg { margin: 0; }
 #portfolio-checkpoints h3 { font-size: 24px; margin-bottom: 16px; }
-#portfolio-checkpoints p { font-size: 18px; line-height: 1.7; margin-bottom: 14px; }
+#portfolio-checkpoints p { font-size: 18px; line-height: 1.6; margin-bottom: 12px; }
 #portfolio-checkpoints code.tag { font-size: 14px; padding: 2px 5px; margin: 2px 0; overflow-wrap: anywhere; }
 #portfolio-reference #bp-code { font-size: 16px !important; line-height: 1.5 !important; padding: 16px 24px; }
 #portfolio-reference .code-head { gap: 16px; }
@@ -979,7 +979,7 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
 <section class="s section-slide" data-title="Part 1: How does the web work?" data-note="Move into the first practical section: how the browser displays a website and how to set up VS Code.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
-  <span class="bdg cyan">00:00 – 00:35 • Opening &amp; Environment Setup</span>
+  <span class="bdg cyan">Opening &amp; Environment Setup</span>
   <h1 style="font-size:68px;max-width:1100px;margin:14px 0">How does the web work behind the scenes?</h1>
   <p class="sub" style="font-size:28px;color:#BAE6FD;max-width:850px">Before writing a tag, understand the journey from entering a website address to seeing the page.</p>
 </section>
@@ -1104,11 +1104,11 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
 </section>
 
-<section class="s" data-title="Set up your workspace (VS Code)" data-note="15 minutes of practice: everyone opens VS Code, creates a folder and index.html, tries ! + Tab, and starts Live Server.">
+<section class="s" data-title="Set up your workspace (VS Code)" data-note="Practice: everyone opens VS Code, creates a folder and index.html, tries ! + Tab, and starts Live Server.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
   <div class="top">
-    <span class="bdg teal">15 minutes of hands-on practice</span>
+    <span class="bdg teal">Hands-on practice</span>
     <h2>Set up your workspace in four steps</h2>
   </div>
   <div class="g4">
@@ -1135,10 +1135,10 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
 </section>
 
-<section class="s section-slide" data-title="Phase 1: Essential HTML tools" data-note="Start Phase 1 (85 minutes): teach each concept using a problem, an explanation, and a live example in the practice file.">
+<section class="s section-slide" data-title="Phase 1: Essential HTML tools" data-note="Start Phase 1: teach each concept using a problem, an explanation, and a live example in the practice file.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
-  <span class="bdg cyan">00:35 – 02:00 (85 Mins) • Phase 1</span>
+  <span class="bdg cyan">Phase 1 • Essential HTML tools</span>
   <h1 style="font-size:66px;max-width:1150px;margin:14px 0">The complete <span dir="ltr" style="color:#7DD3FC">HTML</span> toolkit</h1>
   <p class="sub" style="font-size:28px;color:#BAE6FD;max-width:900px">Learn each tool through: <strong>Problem → Concept → Live example</strong></p>
 </section>
@@ -1620,62 +1620,62 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
 </section>
 
-<section class="s dark" data-title="20-minute break + technical support" data-note="Set the timer (T) to 20 minutes. Mentors help anyone with VS Code or Live Server issues before the project build.">
+<section class="s dark" data-title="Break &amp; technical support" data-note="Use the presenter timer (T) if needed. Mentors help anyone with VS Code or Live Server issues before the project build.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:22px">
-    <span class="bdg cyan">02:00 – 02:20 • 20 Minutes Break</span>
+    <span class="bdg cyan">Break &amp; refresh</span>
     <h1 style="font-size:66px">Take a break and recharge</h1>
     <p class="sub" style="font-size:26px;color:#CBD5E1;max-width:860px">If you have any trouble with <span dir="ltr">VS Code</span> or <span dir="ltr">Live Server</span>, the mentors are here to help before we start building the project!</p>
     <div style="display:flex;gap:16px;margin-top:10px">
-      <button class="btn-ui" onclick="startBreakTimer()">Start a 20-minute timer</button>
+      <button class="btn-ui" onclick="startBreakTimer()">Start break timer</button>
     </div>
   </div>
 </section>
 
-<section class="s section-slide" data-title="Phase 2: Guided hands-on build" data-note="Start Phase 2 (90 minutes): each student builds a complete personal portfolio structure with their own content, step by step.">
+<section class="s section-slide" data-title="Phase 2: Guided hands-on build" data-note="Start Phase 2: each student builds a complete personal portfolio structure with their own content, step by step.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
-  <span class="bdg cyan">02:20 – 03:50 (90 Mins) • Phase 2</span>
+  <span class="bdg cyan">Phase 2 • Guided hands-on build</span>
   <h1 style="font-size:66px;max-width:1150px;margin:14px 0">Let's build our real project!</h1>
   <p class="sub" style="font-size:28px;color:#BAE6FD;max-width:920px">Build a complete <strong>Personal Portfolio</strong> step by step — with your own content, photos, and projects</p>
 </section>
 
-<section class="s" id="portfolio-checkpoints" data-title="Portfolio build: four checkpoints" data-note="Build a semantic HTML-only portfolio in four checkpoints: 15 minutes for the document and navigation, 20 for the hero, 25 for skills and three projects, and 20 for the contact form and footer. Classes prepare the page for Day 2 CSS; no stylesheet or JavaScript is needed today.">
+<section class="s" id="portfolio-checkpoints" data-title="Portfolio build: four checkpoints" data-note="Build a semantic HTML-only portfolio in four checkpoints: document and navigation, hero, skills and three projects, then the contact form and footer. Classes prepare the page for Day 2 CSS; no stylesheet or JavaScript is needed today.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
   <div class="top">
-    <span class="bdg">80-minute HTML5 lab · personalize at each checkpoint</span>
+    <span class="bdg">HTML5 Hands-on Lab • personalize at each checkpoint</span>
     <h2>Build your <span dir="ltr">Portfolio</span> in four checkpoints</h2>
   </div>
   <div class="g4">
     <div class="card step">
-      <div class="checkpoint-head"><div class="num">1</div><span class="bdg outline">15 min</span></div>
+      <div class="checkpoint-head"><div class="num">1</div></div>
       <h3>Document &amp; navigation</h3>
-      <p>Generate the document boilerplate with <code class="tag">! + Tab</code>.</p>
+      <p>Use <code class="tag">! + Tab</code>. Put <code class="tag">.logo</code> on the name link and <code class="tag">.nav-links</code> on the navigation list.</p>
       <p>Add <code class="tag">&lt;header id="top"&gt;</code> and <code class="tag">&lt;nav class="navbar"&gt;</code> with your name and navigation list.</p>
       <p>Link to <code class="tag">#hero</code>, <code class="tag">#skills</code>, <code class="tag">#projects</code>, and <code class="tag">#contact</code>.</p>
     </div>
     <div class="card step">
-      <div class="checkpoint-head"><div class="num">2</div><span class="bdg outline">20 min</span></div>
+      <div class="checkpoint-head"><div class="num">2</div></div>
       <h3>Hero &amp; introduction</h3>
-      <p>Inside <code class="tag">&lt;main&gt;</code>, add <code class="tag">&lt;section id="hero"&gt;</code> and an image at <code class="tag">./images/profile.jpg</code> with descriptive <code class="tag">alt</code>.</p>
+      <p>Inside <code class="tag">&lt;main&gt;</code>, use <code class="tag">&lt;section id="hero" class="container"&gt;</code>. Add <code class="tag">.profile-image</code> to your photo at <code class="tag">./images/profile.jpg</code> with descriptive <code class="tag">alt</code>.</p>
       <p>Use one <code class="tag">&lt;h1&gt;</code> with <code class="tag">&lt;span class="highlight"&gt;</code>, then an intro <code class="tag">&lt;p&gt;</code> with <code class="tag">&lt;strong&gt;</code>.</p>
       <p>Add the CTA: <code class="tag">&lt;a href="#contact" class="btn"&gt;</code>.</p>
     </div>
     <div class="card step">
-      <div class="checkpoint-head"><div class="num">3</div><span class="bdg outline">25 min</span></div>
+      <div class="checkpoint-head"><div class="num">3</div></div>
       <h3>Skills &amp; three projects</h3>
-      <p>Build <code class="tag">&lt;section id="skills"&gt;</code> using <code class="tag">&lt;ul&gt;</code> and <code class="tag">&lt;li&gt;</code>.</p>
+      <p>Give the skills and projects sections <code class="tag">class="container"</code>. Use <code class="tag">id="skills"</code> with <code class="tag">&lt;ul class="skills-list"&gt;</code> and <code class="tag">&lt;li&gt;</code> items.</p>
       <p>Add <code class="tag">&lt;section id="projects"&gt;</code> with <code class="tag">&lt;div class="projects-grid"&gt;</code> containing 3 <code class="tag">&lt;article class="project-card"&gt;</code> items.</p>
-      <p>Give each project a heading, description, and external link with <code class="tag">target="_blank"</code>.</p>
+      <p>Give each project a heading, description, and <code class="tag">.project-link</code> anchor with <code class="tag">target="_blank"</code>.</p>
     </div>
     <div class="card highlight step">
-      <div class="checkpoint-head"><div class="num" style="background:var(--cyan);color:#051B2C">4</div><span class="bdg cyan">20 min</span></div>
+      <div class="checkpoint-head"><div class="num" style="background:var(--cyan);color:#051B2C">4</div></div>
       <h3>Contact &amp; footer</h3>
-      <p>Add <code class="tag">&lt;section id="contact"&gt;</code> and <code class="tag">&lt;form id="contact-form"&gt;</code>.</p>
+      <p>Add <code class="tag">&lt;section id="contact" class="container"&gt;</code> and <code class="tag">&lt;form id="contact-form"&gt;</code>.</p>
       <p>Wrap fields in <code class="tag">&lt;div class="form-group"&gt;</code>. Match each <code class="tag">&lt;label for="..."&gt;</code> to an <code class="tag">&lt;input id="..."&gt;</code> or <code class="tag">&lt;textarea id="..."&gt;</code>.</p>
-      <p>Close <code class="tag">&lt;main&gt;</code>, then add a <code class="tag">&lt;footer&gt;</code> with © 2026 and social links.</p>
+      <p>Use <code class="tag">.btn</code> on the submit button. Close <code class="tag">&lt;main&gt;</code>, then add a <code class="tag">&lt;footer&gt;</code> with © 2026 and a <code class="tag">.social-links</code> list.</p>
     </div>
   </div>
 </section>
@@ -1707,11 +1707,11 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
 </section>
 
-<section class="s" data-title="Mentor review and final polish" data-note="50 minutes of individual support: mentors review these four points with every student before closing.">
+<section class="s" data-title="Mentor review and final polish" data-note="Individual support: mentors review these four points with every student before closing.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
   <div class="top">
-    <span class="bdg amber">03:50 – 04:40 (50 Mins) • Mentoring Checklist</span>
+    <span class="bdg amber">Mentoring Checklist</span>
     <h2>Code checklist before the end of today</h2>
   </div>
   <div class="g2" style="align-items:stretch">
@@ -1746,12 +1746,12 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
 </section>
 
-<section class="s" data-title="Interactive: quick recap quiz" data-note="20-minute wrap-up: ask these three questions and let the students choose before revealing an answer.">
+<section class="s" data-title="Interactive: quick recap quiz" data-note="Wrap-up: ask these three questions and let the students choose before revealing an answer.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
   <div class="top" style="margin-bottom:20px;display:flex;justify-content:space-between;align-items:flex-end">
     <div>
-      <span class="bdg cyan">04:40 – 05:00 • Recap Quiz</span>
+      <span class="bdg cyan">Recap Quiz</span>
       <h2>Test your understanding in three quick questions!</h2>
     </div>
     <button class="btn-ui sec" onclick="resetQuiz()">Reset quiz ↺</button>
@@ -1821,7 +1821,7 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
 
 <nav id="bar" aria-label="Presentation controls">
   <button id="btn-prev" title="Previous (ArrowLeft / PageUp)">← Previous</button>
-  <span id="ct">1 / 24</span>
+  <span id="ct">1 / 28</span>
   <button id="btn-next" title="Next (Space / ArrowRight)">Next →</button>
   <b></b>
   <button id="btn-ov" title="Slide overview (O)">Slides (O)</button>
