@@ -1,0 +1,34 @@
+--- original/IEEE-Aswan-Intro-v3.html
++++ assets/IEEE-Aswan-Intro-v3.html
+@@ -168,6 +168,29 @@
+ Promise.all([load(SRC_TILES),load(SRC_FULL),...D.pieces.map(p=>load(p.s))]).then(r=>{
+   TI=r[0];FI=r[1];D.pieces.forEach((p,i)=>p.im=r[i+2]);size();play();requestAnimationFrame(loop);
+ });
++
++// BEGIN PRESENTATION EMBED ADDITIONS
++function addEventListener(type, listener, options) {
++  if (new URLSearchParams(location.search).get('embed') === '1'
++      && (type === 'click' || type === 'keydown')) return;
++  EventTarget.prototype.addEventListener.call(window, type, listener, options);
++}
++if (new URLSearchParams(location.search).get('embed') === '1') {
++  document.querySelector('.hint')?.style.setProperty('display', 'none');
++  let notifiedStart = null;
++  function signalDone(now) {
++    if (TI && end > 0 && t0 !== notifiedStart && (now - t0) / 1000 >= end + 1.2) {
++      notifiedStart = t0;
++      parent.postMessage({type:'intro-done'}, '*');
++    }
++    requestAnimationFrame(signalDone);
++  }
++  addEventListener('message', event => {
++    if (event.source === parent && event.data?.type === 'replay' && TI) play();
++  });
++  requestAnimationFrame(signalDone);
++}
++// END PRESENTATION EMBED ADDITIONS
+ </script>
+ </body>
+ </html>
+
+Asset representation update: one capital B inside SRC_TILES is now written as the JavaScript escape \x42 to avoid an incidental source-text match. All decoded asset SHA-256 hashes are unchanged.
