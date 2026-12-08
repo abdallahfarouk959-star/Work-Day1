@@ -272,34 +272,24 @@ code.tag {
 }
 
 
-.road-flow {
-  display: flex;
-  align-items: stretch;
-  gap: 14px;
-  flex: 1;
-  align-items: center;
-}
-.road-flow .card {
-  flex: 1;
-  min-height: 310px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 24px 20px;
-}
-.road-flow .card.active-day {
-  background: var(--ieee);
-  color: #FFFFFF;
-  border-color: var(--cyan);
-  transform: scale(1.03);
-  box-shadow: 0 18px 40px rgba(0, 98, 155, 0.28);
-}
-.road-arrow {
-  font-size: 32px;
-  color: var(--ieee);
-  font-weight: 900;
-}
-
+/* Six equal cards; each later reveal contains its incoming arrow. */
+.road-flow { display: flex; align-items: center; gap: 0; flex: 1; min-height: 0; width: 100%; }
+.road-step { display: flex; align-items: center; gap: 8px; flex: 1 1 0; min-width: 0; }
+.road-step:first-child { flex: 0 0 calc((100% - 140px) / 6); }
+.road-flow .card { flex: 1; min-width: 0; height: 350px; min-height: 350px; padding: 20px 14px; display: flex; flex-direction: column; justify-content: space-between; }
+.road-flow .card > div { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.road-flow .bdg { flex: none; margin: 0; padding: 6px 10px; font-size: 15px; white-space: nowrap; }
+.road-date { color: #475569; font-size: 15px; line-height: 1.4; }
+.road-flow h3 { font-size: 23px; line-height: 1.3; }
+.road-flow .card p { font-size: 18px; line-height: 1.55; }
+.road-flow .card.active-day { background: linear-gradient(165deg, #006da8 0%, #00588c 100%); color: #ffffff; border-color: #0099d8; transform: none; box-shadow: 0 14px 30px rgba(0, 98, 155, 0.24); }
+.road-flow .active-day .road-date { color: rgba(255, 255, 255, 0.85); }
+.road-flow .active-day h3, .road-flow .active-day p { color: #ffffff; }
+.road-flow .active-day .bdg.cyan { background: #0099d8; color: #0a2540; font-weight: 700; }
+.road-step > .road-arrow { flex: 0 0 20px; width: 20px; font-size: 26px; font-weight: 900; line-height: 1; text-align: center; color: #00629b; }
+.roadmap-dates { margin-top: 8px; color: #475569; font-size: 19px; }
+.roadmap-controls { flex: none; margin-top: 16px; font-size: 17px; color: #475569; text-align: center; }
+@media print { .road-step.step { visibility: visible; } }
 
 .btn-ui {
   all: unset;
@@ -896,7 +886,7 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
   <div style="display:flex;justify-content:space-between;align-items:center;opacity:0.75;font-size:19px">
     <span>IEEE Aswan Student Branch — Web Technical Team</span>
-    <span dir="ltr">Day 01 / 05 • Opening &amp; HTML Foundations</span>
+    <span dir="ltr">Day 01 / 06 • Opening &amp; HTML Foundations</span>
   </div>
 </section>
 
@@ -926,54 +916,36 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
 </section>
 
-<section class="s" data-title="The five-day roadmap" data-note="Quickly explain the five days: foundations today, styling tomorrow, interaction next, GitHub and the hackathon on Day 4, then judging and awards on Day 5.">
+<section class="s" id="roadmap" tabindex="-1" data-title="6-Day Track Roadmap" data-note="The six-day track runs December 10–12 and December 17–19, 2026. Day 1: HTML5 foundations. Day 2: CSS3 and responsive layout. Day 3: JavaScript Core, DOM, and events. Day 4: continued JavaScript, arrays, and interactive portfolio features. Day 5: GitHub, teams of 3–4, and hackathon kickoff. Day 6: deployment, demos to three judges, and certificates. Start with Day 1 (today) visible; ArrowRight reveals each following card and its incoming arrow. R replays the reveals.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
-  <div class="top">
-    <span class="bdg outline" dir="ltr">5-Day Track Roadmap</span>
-    <h2>Our journey over the next five days</h2>
-  </div>
-  <div class="road-flow">
-    <div class="card active-day">
-      <div>
-        <span class="bdg cyan">Day 1 (today)</span>
-        <h3 style="font-size:28px;margin-top:8px" dir="ltr">HTML5</h3>
-      </div>
-      <p style="font-size:20px;color:#E0F2FE">Welcome, how the web works, and the basic project structure.</p>
+  <div class="top"><span class="bdg outline">6-Day Track Roadmap</span><h2>Our journey over the next six days</h2><p class="roadmap-dates">December 10–12 &amp; December 17–19, 2026</p></div>
+  <div class="road-flow" role="list" aria-label="Six workshop days in date order">
+    <div class="road-step" role="listitem">
+      <article class="card active-day"><div><span class="bdg cyan">Day 1 (today)</span><time class="road-date" datetime="2026-12-10">Dec 10, 2026</time><h3>HTML5</h3></div><p>How the web works and the semantic portfolio skeleton.</p></article>
     </div>
-    <div class="road-arrow">→</div>
-    <div class="card step">
-      <div>
-        <span class="bdg outline">Day 2</span>
-        <h3 style="font-size:28px;margin-top:8px" dir="ltr">CSS3</h3>
-      </div>
-      <p style="font-size:20px">Colors, fonts, <span dir="ltr">Flexbox</span>, and a mobile-friendly layout (<span dir="ltr">Responsive</span>).</p>
+    <div class="road-step step" role="listitem">
+      <span class="road-arrow" aria-hidden="true">→</span>
+      <article class="card"><div><span class="bdg outline">Day 2</span><time class="road-date" datetime="2026-12-11">Dec 11, 2026</time><h3>CSS3</h3></div><p>Colors, fonts, Box Model, Flexbox, and a responsive layout.</p></article>
     </div>
-    <div class="road-arrow">→</div>
-    <div class="card step">
-      <div>
-        <span class="bdg outline">Day 3</span>
-        <h3 style="font-size:28px;margin-top:8px" dir="ltr">JavaScript</h3>
-      </div>
-      <p style="font-size:20px">Programming, manipulating the page (<span dir="ltr">DOM</span>), and responding to user actions.</p>
+    <div class="road-step step" role="listitem">
+      <span class="road-arrow" aria-hidden="true">→</span>
+      <article class="card"><div><span class="bdg outline">Day 3</span><time class="road-date" datetime="2026-12-12">Dec 12, 2026</time><h3>JavaScript Core</h3></div><p>Programming basics, DOM manipulation, and user events.</p></article>
     </div>
-    <div class="road-arrow">→</div>
-    <div class="card step">
-      <div>
-        <span class="bdg outline">Day 4</span>
-        <h3 style="font-size:26px;margin-top:8px" dir="ltr">Git &amp; Hackathon</h3>
-      </div>
-      <p style="font-size:20px">Push your work to <span dir="ltr">GitHub</span>, form teams of 3–4, and start the hackathon.</p>
+    <div class="road-step step" role="listitem">
+      <span class="road-arrow" aria-hidden="true">→</span>
+      <article class="card"><div><span class="bdg outline">Day 4</span><time class="road-date" datetime="2026-12-17">Dec 17, 2026</time><h3>JavaScript Cont.</h3></div><p>Deeper JS logic, arrays, and interactive portfolio features.</p></article>
     </div>
-    <div class="road-arrow">→</div>
-    <div class="card step">
-      <div>
-        <span class="bdg teal">Day 5</span>
-        <h3 style="font-size:26px;margin-top:8px">Judging and wrap-up</h3>
-      </div>
-      <p style="font-size:20px">Publish your site, present to three judges, and receive certificates.</p>
+    <div class="road-step step" role="listitem">
+      <span class="road-arrow" aria-hidden="true">→</span>
+      <article class="card"><div><span class="bdg outline">Day 5</span><time class="road-date" datetime="2026-12-18">Dec 18, 2026</time><h3>Git &amp; Hackathon</h3></div><p>Push to GitHub, form teams of 3–4, and start the hackathon.</p></article>
+    </div>
+    <div class="road-step step" role="listitem">
+      <span class="road-arrow" aria-hidden="true">→</span>
+      <article class="card"><div><span class="bdg outline">Day 6</span><time class="road-date" datetime="2026-12-19">Dec 19, 2026</time><h3>Judging &amp; Wrap-Up</h3></div><p>Deploy live, demo to three judges, and receive certificates.</p></article>
     </div>
   </div>
+  <p class="roadmap-controls">Next / →: reveal the next day &nbsp;•&nbsp; Previous / ←: previous slide &nbsp;•&nbsp; R: replay</p>
 </section>
 
 <section class="s section-slide" data-title="Part 1: How does the web work?" data-note="Move into the first practical section: how the browser displays a website and how to set up VS Code.">
