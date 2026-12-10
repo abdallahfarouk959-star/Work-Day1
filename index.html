@@ -823,6 +823,60 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
 .labels-picker-pair .labels-control-head { flex-direction: column; align-items: flex-start; gap: 5px; }
 #form-controls-slide input[type="range"] { width: 100%; height: 42px; cursor: pointer; }
 #form-controls-slide input[type="color"] { width: 100%; height: 42px; border: 1.5px solid var(--bd); border-radius: 10px; padding: 4px; background: #F8FBFE; cursor: pointer; }
+/* === SLIDE 7.2 REGISTRATION CHALLENGE === */
+#registration-challenge-slide { background: #F4F7FA; color: #0A2540; }
+#registration-challenge-slide .bg-grid { background-image: radial-gradient(#00629B14 1.5px, #FFFFFF00 1.5px); }
+#registration-challenge-slide > .top, .registration-layout { position: relative; }
+#registration-challenge-slide > .top { margin-bottom: 18px; }
+#registration-challenge-slide .bdg.outline { background: #FFFFFF00; color: #00629b; border-color: #00629b; }
+#registration-challenge-slide h2 { font-size: 40px; color: #071021; }
+#registration-challenge-slide .sub { font-size: 21px; line-height: 1.45; color: #475569; opacity: 1; }
+.registration-layout { display: flex; align-items: flex-start; gap: 24px; flex: 1; min-height: 0; }
+.registration-card { background: #FFFFFF; border: 1.5px solid #CFE0EE; border-radius: 22px; padding: 18px 22px; box-shadow: 0 8px 24px #0A25400A; min-width: 0; }
+.registration-checklist { flex: 1 1 0; display: flex; flex-direction: column; align-self: flex-start; height: auto; min-height: 0; overflow: visible; }
+#registration-challenge-slide h3 { color: #0A2540; font-size: 21px; line-height: 1.3; }
+.registration-checklist > p { font-size: 16px; line-height: 1.4; color: #475569; margin-top: 5px; }
+.registration-checklist ol { display: flex; flex-direction: column; gap: 1px; flex: 0 1 auto; list-style: none; counter-reset: registration-field; margin-top: 8px; }
+.registration-checklist li { display: flex; align-items: center; gap: 10px; counter-increment: registration-field; border-top: 1px solid #E6EEF5; padding: 4px 0; font-size: 16px; line-height: 1.2; min-width: 0; }
+.registration-checklist li::before { content: counter(registration-field); display: flex; align-items: center; justify-content: center; width: 27px; height: 27px; flex: none; border-radius: 50%; background: #e6f2fa; color: #00629b; font-size: 14px; font-weight: 800; }
+.registration-checklist li > div { min-width: 0; }
+.registration-checklist strong { display: block; font-size: 17px; margin-bottom: 2px; }
+.registration-checklist code { color: #00629b; font: 14px/1.35 Consolas, monospace; overflow-wrap: anywhere; }
+.registration-checklist small { font-size: 14px; color: #475569; }
+.registration-right { display: flex; flex-direction: column; gap: 12px; flex: 1; min-width: 0; }
+.registration-preview { flex: 1; }
+.registration-preview h3 { margin-bottom: 10px; }
+#registration-preview-form { display: flex; flex-direction: column; gap: 8px; }
+.registration-form-row { display: flex; gap: 14px; }
+.registration-field { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
+.registration-field-wide { flex: 1 1 100%; }
+#registration-preview-form label, #registration-preview-form legend { font-size: 14px; line-height: 1.35; font-weight: 600; color: #0A2540; cursor: pointer; }
+#registration-preview-form input { color: #0A2540; background: #F8FBFE; font: 14px 'Segoe UI', sans-serif; accent-color: #00629b; }
+#registration-preview-form .registration-field input { width: 100%; min-width: 0; height: 31px; padding: 4px 8px; border: 1px solid #CFE0EE; border-radius: 7px; }
+#registration-preview-form fieldset { border: 0; min-width: 0; }
+#registration-preview-form legend { margin-bottom: 4px; }
+.registration-choices, .registration-choice { display: flex; align-items: center; gap: 8px; }
+.registration-choices { gap: 22px; }
+.registration-choice input { width: 16px; height: 16px; flex: none; }
+.registration-rules ol { margin: 9px 0 0 20px; display: flex; flex-direction: column; gap: 7px; }
+.registration-rules li { font-size: 14px; line-height: 1.35; color: #475569; padding-left: 3px; }
+.registration-rules strong { color: #0A2540; }
+.registration-rules code { font-size: 13px; color: #00629b; }
+.registration-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: none; padding: 9px 16px; border: 1.5px solid #00629b; border-radius: 10px; background: #00629b; color: #FFFFFF; font: 700 15px 'Segoe UI', sans-serif; cursor: pointer; }
+#registration-preview-form .registration-button { padding: 6px 14px; font-size: 14px; }
+.registration-reveal { background: #e6f2fa; color: #00629b; width: 100%; }
+.registration-button:hover { background: #e6f2fa; color: #00629b; }
+#registration-challenge-slide :is(button, input, pre):focus-visible { outline: 3px solid #0099D8; outline-offset: 2px; }
+.registration-solution[hidden] { display: none; }
+.registration-solution { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; padding: 26px 52px; background: #071320E6; }
+.registration-solution-dialog { display: flex; flex-direction: column; width: 90%; max-width: 760px; max-height: 84vh; min-height: 0; padding: 24px; box-sizing: border-box; background: #FFFFFF; color: #0A2540; border: 1.5px solid #CFE0EE; border-radius: 22px; box-shadow: 0 20px 60px #07132066; }
+.registration-solution-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; width: 100%; box-sizing: border-box; flex: none; margin-bottom: 14px; }
+.registration-solution-head h3 { min-width: 0; }
+.registration-solution-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.registration-solution-actions .registration-button { padding: 8px 16px; width: auto; }
+.registration-solution-code { background: #0f172a; color: #f8fafc; padding: 18px 20px; border: 0; border-radius: 12px; font: 13.5px/1.55 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 58vh; overflow-y: auto; overflow-x: hidden; margin: 0; min-height: 0; tab-size: 2; }
+.registration-solution-code code { font: inherit; color: inherit; }
+
 /* === PORTFOLIO LAB === */
 #portfolio-checkpoints .g4 { align-items: stretch; min-height: 0; }
 #portfolio-checkpoints .card { padding: 24px 22px; min-width: 0; }
@@ -1595,6 +1649,107 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
   </div>
 </section>
 
+<section class="s" id="registration-challenge-slide" data-title="7.2 Hands-On Challenge — Build an IEEE Workshop Registration Form" data-note="After the live demo, ask students to build their own complete registration form using the checklist and target preview. Keep the solution hidden while they code. Check every label's for/id connection, the shared name=track radio group, and native validation with empty required fields and an invalid email. Reveal Solution Code only during the walkthrough; use Copy code or Close, or press Escape. Entering, leaving, or replaying this slide hides the answer again.">
+  <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
+  <div class="bg-grid"></div>
+  <div class="top">
+    <span class="bdg outline" dir="ltr">7.2 Hands-On Challenge</span>
+    <h2>Build an IEEE Workshop Registration Form</h2>
+    <p class="sub">Apply what you just saw: combine text, security, choices, and accessible labels in one clean <code>&lt;form&gt;</code>.</p>
+  </div>
+  <div class="registration-layout">
+    <article class="registration-card registration-checklist">
+      <h3>Required Fields Checklist</h3>
+      <p>7 inputs + Submit · Build everything inside a <code>&lt;form&gt;</code>.</p>
+      <ol>
+        <li><div><strong>Full Name</strong><code>&lt;input type="text" required&gt;</code></div></li>
+        <li><div><strong>Email Address</strong><code>&lt;input type="email" required&gt;</code></div></li>
+        <li><div><strong>Password</strong><code>&lt;input type="password" required&gt;</code></div></li>
+        <li><div><strong>Phone Number</strong><code>&lt;input type="tel"&gt;</code></div></li>
+        <li><div><strong>Age</strong><code>&lt;input type="number"&gt;</code></div></li>
+        <li><div><strong>Preferred Track</strong><small>2 <code>&lt;input type="radio"&gt;</code> options: Frontend Track &amp; AI Track</small></div></li>
+        <li><div><strong>Agreement</strong><code>&lt;input type="checkbox" required&gt;</code><br><small>I agree to the workshop rules</small></div></li>
+        <li><div><strong>Submit Button</strong><code>&lt;button type="submit"&gt;Register Now&lt;/button&gt;</code></div></li>
+      </ol>
+    </article>
+    <div class="registration-right">
+      <article class="registration-card registration-preview">
+        <h3>Target Preview</h3>
+        <form id="registration-preview-form">
+          <div class="registration-form-row">
+            <div class="registration-field"><label for="registration-full-name">Full Name</label><input type="text" id="registration-full-name" name="fullName" placeholder="Your full name" autocomplete="name" required></div>
+            <div class="registration-field"><label for="registration-email">Email Address</label><input type="email" id="registration-email" name="email" placeholder="name@example.com" autocomplete="email" required></div>
+          </div>
+          <div class="registration-form-row">
+            <div class="registration-field"><label for="registration-password">Password</label><input type="password" id="registration-password" name="password" placeholder="Create a password" autocomplete="new-password" required></div>
+            <div class="registration-field"><label for="registration-phone">Phone Number</label><input type="tel" id="registration-phone" name="phone" placeholder="+20 100 000 0000" autocomplete="tel"></div>
+          </div>
+          <div class="registration-form-row">
+            <div class="registration-field registration-field-wide"><label for="registration-age">Age</label><input type="number" id="registration-age" name="age" min="15" max="60" placeholder="19"></div>
+          </div>
+          <fieldset>
+            <legend>Preferred Track</legend>
+            <div class="registration-choices">
+              <div class="registration-choice"><input type="radio" id="registration-track-frontend" name="track" value="frontend" required><label for="registration-track-frontend">Frontend Track</label></div>
+              <div class="registration-choice"><input type="radio" id="registration-track-ai" name="track" value="ai"><label for="registration-track-ai">AI Track</label></div>
+            </div>
+          </fieldset>
+          <div class="registration-choice"><input type="checkbox" id="registration-rules" name="rules" required><label for="registration-rules">I agree to the workshop rules</label></div>
+          <button class="registration-button" type="submit">Register Now</button>
+        </form>
+      </article>
+      <article class="registration-card registration-rules">
+        <h3>3 Rules to Check Before You Finish</h3>
+        <ol>
+          <li><strong>Every input needs a <code>&lt;label&gt;</code>:</strong> Connect <code>for="id"</code> to <code>id="..."</code> so clicking the text focuses or toggles the field.</li>
+          <li><strong>Group your <code>radio</code> buttons:</strong> Give both radio inputs the exact same <code>name="track"</code> attribute so only one can be picked.</li>
+          <li><strong>Test browser validation:</strong> Click <strong>Register Now</strong> while empty or with an invalid email to verify built-in checks work.</li>
+        </ol>
+      </article>
+      <button type="button" id="registration-reveal" class="registration-button registration-reveal" aria-haspopup="dialog" aria-controls="registration-solution" aria-expanded="false">Reveal Solution Code</button>
+    </div>
+  </div>
+  <div id="registration-solution" class="registration-solution" hidden>
+    <div class="registration-solution-dialog" role="dialog" aria-modal="true" aria-labelledby="registration-solution-title">
+      <div class="registration-solution-head">
+        <h3 id="registration-solution-title">Registration Form — HTML Solution</h3>
+        <div class="registration-solution-actions">
+          <button type="button" id="registration-copy" class="registration-button" aria-live="polite">Copy code</button>
+          <button type="button" id="registration-close" class="registration-button registration-reveal">Close</button>
+        </div>
+      </div>
+      <pre class="registration-solution-code" tabindex="0" aria-label="HTML solution"><code id="registration-solution-code">&lt;form&gt;
+  &lt;label for="full-name"&gt;Full Name&lt;/label&gt;
+  &lt;input type="text" id="full-name" name="fullName" required /&gt;
+
+  &lt;label for="email"&gt;Email Address&lt;/label&gt;
+  &lt;input type="email" id="email" name="email" required /&gt;
+
+  &lt;label for="password"&gt;Password&lt;/label&gt;
+  &lt;input type="password" id="password" name="password" required /&gt;
+
+  &lt;label for="phone"&gt;Phone Number&lt;/label&gt;
+  &lt;input type="tel" id="phone" name="phone" /&gt;
+
+  &lt;label for="age"&gt;Age&lt;/label&gt;
+  &lt;input type="number" id="age" name="age" min="15" max="60" /&gt;
+
+  &lt;p&gt;Preferred Track&lt;/p&gt;
+  &lt;input type="radio" id="track-frontend" name="track" value="frontend" required /&gt;
+  &lt;label for="track-frontend"&gt;Frontend Track&lt;/label&gt;
+
+  &lt;input type="radio" id="track-ai" name="track" value="ai" /&gt;
+  &lt;label for="track-ai"&gt;AI Track&lt;/label&gt;
+
+  &lt;input type="checkbox" id="rules" name="rules" required /&gt;
+  &lt;label for="rules"&gt;I agree to the workshop rules&lt;/label&gt;
+
+  &lt;button type="submit"&gt;Register Now&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    </div>
+  </div>
+</section>
+
 <section class="s dark" data-title="Break &amp; technical support" data-note="Use the presenter timer (T) if needed. Mentors help anyone with VS Code or Live Server issues before the project build.">
   <img src="./logo.jpg" alt="Workshop Logo" class="workshop-logo slide-logo">
   <div class="bg-grid"></div>
@@ -1796,7 +1951,7 @@ button.bug-line:hover, button.bug-line:focus-visible { background: #1E293B; outl
 
 <nav id="bar" aria-label="Presentation controls">
   <button id="btn-prev" title="Previous (ArrowLeft / PageUp)">← Previous</button>
-  <span id="ct">1 / 28</span>
+  <span id="ct">1 / 29</span>
   <button id="btn-next" title="Next (Space / ArrowRight)">Next →</button>
   <b></b>
   <button id="btn-ov" title="Slide overview (O)">Slides (O)</button>
@@ -1863,6 +2018,7 @@ function go(newIdx, revealAll = false) {
   if (stage.classList.contains('intro-fade')) {
     introFadeTimer = setTimeout(() => stage.classList.remove('intro-fade'), 450);
   }
+  if (slides[idx].id === 'registration-challenge-slide' || slides[newIdx].id === 'registration-challenge-slide') registrationChallenge.close(false);
   if (slides[idx].id === 'api-slide' && newIdx !== idx) apiDemo.reset();
   if (slides[idx].id === 'recipe-challenge-slide' || slides[newIdx].id === 'recipe-challenge-slide') recipeChallenge.reset();
   if (slides[newIdx].id === 'intro-slide') {
@@ -1896,6 +2052,7 @@ function prev() {
 }
 
 function replay() {
+  if (slides[idx].id === 'registration-challenge-slide') registrationChallenge.close(false);
   if (slides[idx].id === 'recipe-challenge-slide') recipeChallenge.reset();
   if (slides[idx].id === 'intro-slide') {
     introFrame.contentWindow.postMessage({ type: 'replay' }, '*');
@@ -1948,6 +2105,7 @@ document.getElementById('btn-notes').onclick = toggleNotes;
 document.getElementById('btn-fs').onclick = toggleFullscreen;
 
 document.addEventListener('keydown', (e) => {
+  if (!document.getElementById('registration-solution').hidden) return;
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   const target = e.target instanceof Element ? e.target : document.activeElement;
   if (target.closest('input, textarea') || target.isContentEditable) return;
@@ -2889,6 +3047,90 @@ const recipeChallenge = (() => {
   toggle.addEventListener('click', () => setSolution(!solved));
   document.getElementById('recipe-start').addEventListener('click', () => go(slides.indexOf(slide)));
   return { reset, setSolution, isSolved: () => solved };
+})();
+
+const registrationChallenge = (() => {
+  const slide = document.getElementById('registration-challenge-slide');
+  const overlay = document.getElementById('registration-solution');
+  const trigger = document.getElementById('registration-reveal');
+  const closeButton = document.getElementById('registration-close');
+  const copyButton = document.getElementById('registration-copy');
+  const code = document.getElementById('registration-solution-code');
+  const background = [...slide.children].filter(element => element !== overlay);
+  let copyTimer;
+
+  function close(restoreFocus = true) {
+    if (overlay.contains(document.activeElement)) document.activeElement.blur();
+    overlay.hidden = true;
+    background.forEach(element => { element.inert = false; });
+    trigger.setAttribute('aria-expanded', 'false');
+    clearTimeout(copyTimer);
+    copyButton.textContent = 'Copy code';
+    if (restoreFocus) trigger.focus();
+  }
+
+  trigger.addEventListener('click', () => {
+    overlay.hidden = false;
+    background.forEach(element => { element.inert = true; });
+    trigger.setAttribute('aria-expanded', 'true');
+    closeButton.focus();
+  });
+  closeButton.addEventListener('click', () => close());
+  overlay.addEventListener('click', event => {
+    if (event.target === overlay) close();
+  });
+  overlay.addEventListener('keydown', event => {
+    event.stopPropagation();
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      close();
+    } else if (event.key === 'Tab') {
+      const focusable = [...overlay.querySelectorAll('button, [tabindex="0"]')];
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+  function fallbackCopy() {
+    const field = document.createElement('textarea');
+    field.value = code.textContent;
+    field.readOnly = true;
+    field.style.cssText = 'position:fixed;left:-9999px;top:0';
+    overlay.appendChild(field);
+    field.select();
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch {}
+    field.remove();
+    copyButton.focus();
+    return copied;
+  }
+  copyButton.addEventListener('click', async () => {
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      copied = true;
+    } catch {
+      if (!overlay.hidden) copied = fallbackCopy();
+    }
+    if (overlay.hidden) return;
+    copyButton.textContent = copied ? 'Copied!' : 'Select code to copy';
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => { copyButton.textContent = 'Copy code'; }, 2000);
+  });
+  document.getElementById('registration-preview-form').addEventListener('submit', event => event.preventDefault());
+  slide.addEventListener('keydown', event => {
+    if (event.target.closest('input')) event.stopPropagation();
+  });
+  ['touchstart', 'touchend'].forEach(type => slide.addEventListener(type, event => {
+    if (event.target.closest('input, label, button, .registration-solution')) event.stopPropagation();
+  }, { passive: true }));
+  return { close };
 })();
 
 const formControlsSlide = document.getElementById('form-controls-slide');
